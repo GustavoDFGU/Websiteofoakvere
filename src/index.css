@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  
+  --color-wood-dark: #2D1B10;
+  --color-oak-brown: #3F2E23;
+  --color-atmore-brown: #24160E;
+  --color-warm-gray: #F9F9F7;
+  --color-ink: #141414;
+}
+
+@layer base {
+  body {
+    @apply bg-oak-brown text-white font-sans antialiased selection:bg-white selection:text-ink;
+  }
+}
+
+.wood-texture {
+  background-image: radial-gradient(circle at 2px 2px, rgba(255, 255, 255, 0.05) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.glass-nav {
+  @apply bg-oak-brown/80 backdrop-blur-sm border-b border-white/10;
+}
+
+.hero-gradient {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.3), rgba(0,0,0,0.7));
+}
+
+.label-bold {
+  @apply text-[10px] font-bold uppercase tracking-[0.3em] text-white;
+}
